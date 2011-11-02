@@ -1,0 +1,26 @@
+Prerequisites
+==============
+- Sign up for Heroku account
+- An existing QF/n collaborator adds you as a collaborator
+- Install Git
+- Install Ruby
+- Install heroku gem `gem install heroku`
+
+Deploying the website
+=====================
+
+Login to Heroku and add your ssh credentials
+   
+    heroku auth:login
+    heroku keys:add
+
+Add the Heroku remote to your local repo
+    
+    git remote add heroku git@heroku.com:quickfixn.git
+
+Push updates to the Heroku remote
+    
+    git push heroku master
+
+Check the website http://quickfixn.org
+
