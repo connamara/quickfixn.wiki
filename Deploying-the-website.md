@@ -13,6 +13,10 @@ Clone the repository
 
     git clone git@github.com:connamara/quickfixn.git
 
+Navigate to the directory
+
+    cd quickfixn
+
 Login to Heroku and add your ssh credentials
    
     heroku auth:login
