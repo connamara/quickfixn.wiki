@@ -1,7 +1,7 @@
 Prerequisites
 ==============
 - Sign up for Heroku account
-- An existing QF/n collaborator adds you as a collaborator
+- Existing QF/n collaborator adds you as a collaborator on Heroku
 - Install Git
 - Install Ruby
 - Install heroku gem `gem install heroku`
