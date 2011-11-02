@@ -1,5 +1,7 @@
+Deploying the website
+
 Prerequisites
-==============
+-------------
 - Sign up for Heroku account
 - Existing QF/n collaborator adds you as a collaborator on Heroku
 - Install Git
@@ -7,7 +9,7 @@ Prerequisites
 - Install heroku gem `gem install heroku`
 
 Deploying the website
-=====================
+---------------------
 
 Clone the repository
 
