@@ -9,6 +9,10 @@ Prerequisites
 Deploying the website
 =====================
 
+Clone the repository
+
+    git clone git@github.com:connamara/quickfixn.git
+
 Login to Heroku and add your ssh credentials
    
     heroku auth:login
