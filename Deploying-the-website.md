@@ -3,11 +3,11 @@ Deploying the website
 
 Prerequisites
 -------------
-- Sign up for Heroku account
+- Sign up for Heroku account ([signup page](https://api.heroku.com/signup))
 - Existing QF/n collaborator adds you as a collaborator on Heroku
 - Install Git
 - Install Ruby
-- Install heroku gem `gem install heroku`
+- Install heroku gem: `gem install heroku`
 
 Deploying the website
 ---------------------
@@ -20,7 +20,7 @@ Navigate to the directory
 
     cd quickfixn
 
-If deploying for the first time from this server, login to Heroku and add your ssh credentials
+If deploying for the first time from this server, login to Heroku and add your ssh credentials (run these commands verbatim):
    
     heroku auth:login
     heroku keys:add
