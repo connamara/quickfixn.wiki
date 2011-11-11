@@ -1,4 +1,4 @@
-[QuickFIX/n Homepage](http:://quickfixn.org)
+[QuickFIX/n Homepage](http://quickfixn.org)
 
 **Most documentation can be found on the project homepage** 
 
