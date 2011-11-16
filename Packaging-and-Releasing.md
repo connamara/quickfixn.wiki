@@ -1,9 +1,8 @@
-
 ## Prerequisites: 
 
 - [git] (http://code.google.com/p/msysgit/) is setup and in your Windows PATH
 - ruby is installed and in your Windows PATH
-- nokogiri, rubyzip, and aws-s3 gems are installed.
+- nokogiri, rubyzip, mustache, and aws-s3 gems are installed.
 - MSBuild.exe (v3.5) is in your Windows PATH
 
 ## Steps
