@@ -2,6 +2,8 @@
 
 We use [semantic versioning](http://semver.org/).
 
+> Bug fixes not affecting the API increment the patch version, backwards compatible API additions/changes increment the minor version, and backwards incompatible API changes increment the major version.
+
 Key points are these:
 
 1. Version 1.0.0 defines the public API. The way in which the version number is incremented after this release is dependent on this public API and how it changes.
