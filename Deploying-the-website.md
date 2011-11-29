@@ -7,7 +7,7 @@ Prerequisites
 - Existing QF/n collaborator adds you as a collaborator on Heroku
 - Install Git
 - Install Ruby
-- Install required gems: `gem install heroku mustache`
+- Install Heroku gem: `gem install heroku`
 
 Deploying the website
 ---------------------
