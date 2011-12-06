@@ -19,23 +19,23 @@ Key points are these:
 - MSBuild.exe (v3.5) is in your Windows PATH
 
 ## Steps
-1.  Determine your release tag; it should have the format vN.N.N (e.g. v1.0.2).  In the following steps, we'll call it `<TAGNAME>`.
+1. Check NEXT_VERSION.md and determine the new release tag (e.g. something like v1.0.2).  In the following steps, we'll call it `<TAGNAME>`.
 
-2. Update RELEASE_NOTES.md with your new version details and check it in.
+1. Move the items from NEXT_VERSION.md into RELEASE_NOTES.md.  In NEXT_VERSION.md, clear the items and update the "LAST RELEASE" tag to `<TAGNAME>`.  Commit and push the two files.
 
-3. Make sure you are on master and have the most recent revision:
+1. Make sure you are on master and have the most recent revision:
 
         git checkout master
         git pull
 
-4. Run this script.  You'll need to the Amazon S3 keys.
+1. Run this script.  You'll need to the Amazon S3 keys.
 
         package_release.bat <TAGNAME> <S3_ACCESS_KEY> <S3_SECRET_KEY>
 
     This script will update the downloads page, create the tag, build, package, and upload QuickFIX/n to the web.
 
-5. Push the tag:
+1. Push the tag:
     
         git push origin master <TAGNAME>
 
-6. Finally, [deploy the website](quickfixn/wiki/Deploying-the-website).
+1. Finally, [deploy the website](quickfixn/wiki/Deploying-the-website).
