@@ -28,7 +28,7 @@ Key points are these:
         git checkout master
         git pull
 
-1. Run this script.  You'll need to the Amazon S3 keys.
+1. Run this script.  You'll need to get the Amazon S3 keys.  (These are Connamara's S3 keys; **DO NOT** post them to this wiki or include them in any Git-repo file!)
 
         package_release.bat <TAGNAME> <S3_ACCESS_KEY> <S3_SECRET_KEY>
 
