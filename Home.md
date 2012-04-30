@@ -2,7 +2,7 @@
 
 **Most documentation can be found on the project homepage** 
 
-[Jenkins](quickfixbuild.connamara.com)
+[Jenkins](http://quickfixbuild.connamara.com)
 
 [[Packaging and Releasing]]
 
