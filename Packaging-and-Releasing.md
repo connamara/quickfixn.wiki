@@ -19,9 +19,9 @@ Key points are these:
 - MSBuild.exe (v3.5) is in your Windows PATH
 
 ## Steps
-1. Check NEXT_VERSION.md and determine the new release tag (e.g. something like v1.0.2).  In the following steps, we'll call it `<TAGNAME>`.
+1. Determine the new release tag (e.g. something like v1.0.2) by examining RELEASE_NOTES.md and NEXT_VERSION.md.  In the following steps, we'll call it `<TAGNAME>`.
 
-1. Move the items from NEXT_VERSION.md into RELEASE_NOTES.md.  In NEXT_VERSION.md, clear the items and update the "LAST RELEASE" tag to `<TAGNAME>`.  Commit and push the two files.
+1. Move the items from NEXT_VERSION.md into RELEASE_NOTES.md.  Make sure the items are cleared from NEXT_VERSION.md.  Commit and push the two files.
 
 1. Make sure you are on master and have the most recent revision:
 
