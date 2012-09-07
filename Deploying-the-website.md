@@ -20,7 +20,7 @@ Navigate to the directory
 
     cd quickfixn
 
-If deploying for the first time from this server, login to Heroku and add your ssh credentials (run these commands verbatim):
+If deploying for the first time from this machine, login to Heroku and add your ssh credentials (run these commands verbatim):
    
     heroku auth:login
     heroku keys:add
