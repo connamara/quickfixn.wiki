@@ -2,6 +2,8 @@
 
 **Most documentation can be found on the project homepage** 
 
+[[Contributor FAQ]]
+
 [Jenkins](http://quickfixbuild.connamara.com)
 
 [[Packaging and Releasing]]
