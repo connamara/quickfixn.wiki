@@ -16,9 +16,12 @@ Key points are these:
 - [git] (http://code.google.com/p/msysgit/) is setup and in your Windows PATH
 - ruby is installed and in your Windows PATH
 - nokogiri, rubyzip, mustache, and aws-s3 gems are installed.
-- MSBuild.exe (v3.5) is in your Windows PATH
 
 ## Steps
+1. Did you install those gems mentioned above?
+
+1. Open a Visual Studio Command Prompt, so that MSBuild and related tools are in your path.
+
 1. Determine the new release tag (e.g. something like v1.0.2) by examining RELEASE_NOTES.md and NEXT_VERSION.md.  In the following steps, we'll call it `<TAGNAME>`.
 
 1. Move the items from NEXT_VERSION.md into RELEASE_NOTES.md.  Make sure the items are cleared from NEXT_VERSION.md.  Commit and push the two files.
