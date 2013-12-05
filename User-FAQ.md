@@ -36,3 +36,21 @@ Here is some example code showing you how you can loop through all the sessions 
         else
             Console.WriteLine("Does not have Woot");
     }
+
+### How can I create a Message object from a raw FIX string?
+
+I am continually surprised by how many people want to do this.  Where are you guys getting your FIX strings from if not from a live FIX connection?
+
+Anyway, you want `Message.FromString()`.  Use it like follows:
+
+    string msgStr = <your message>
+    
+    var dd = new QuickFix.DataDictionary.DataDictionary();
+    dd.Load("../../../spec/fix/FIX44.xml"); // or whatever file
+    
+    IMessageFactory defaultMsgFactory = new DefaultMessageFactory();
+    
+    var msg = new QuickFix.FIX44.ExecutionReport();
+    msg.FromString(msgStr,true,dd,dd,defaultMsgFactory);
+
+(This is lifted from the unit tests, where it's used quite a bit.)
