@@ -53,4 +53,4 @@ Anyway, you want `Message.FromString()`.  Use it like follows:
     var msg = new QuickFix.FIX44.ExecutionReport();
     msg.FromString(msgStr,true,dd,dd,defaultMsgFactory);
 
-(This is lifted from the unit tests, where it's used quite a bit.)
+(This is lifted from the unit tests, where this technique is used quite a bit.)
