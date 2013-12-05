@@ -46,7 +46,7 @@ Anyway, you want `Message.FromString()`.  Use it like follows:
     string msgStr = <your message>
     
     var dd = new QuickFix.DataDictionary.DataDictionary();
-    dd.Load("../../../spec/fix/FIX44.xml"); // or whatever file
+    dd.Load("some/path/FIX44.xml"); // or whatever file
     
     IMessageFactory defaultMsgFactory = new DefaultMessageFactory();
     
