@@ -2,7 +2,9 @@
 
 **Most documentation can be found on the project homepage** 
 
-[[Contributor FAQ]]
+### [[User FAQ]]
+
+### [[Contributor FAQ]]
 
 [Jenkins](http://quickfixbuild.connamara.com)
 
