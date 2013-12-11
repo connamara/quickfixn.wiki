@@ -18,7 +18,7 @@ Key points are these:
 - nokogiri, rubyzip, mustache, and aws-s3 gems are installed.
 
 ## Steps
-1. Did you install those gems mentioned above?
+1. Did you install those gems mentioned above?  **(They're not in the Gemfile!)**
 
 1. Open a Visual Studio Command Prompt, so that MSBuild and related tools are in your path.
 
