@@ -33,5 +33,9 @@ Push updates to the Heroku remote
     
     git push heroku master
 
+(or if pushing a non-master branch, like a maintenance branch)
+
+    git push heroku some_maintenance_branch:master
+
 Check the website http://quickfixn.org
 
