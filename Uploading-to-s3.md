@@ -9,7 +9,5 @@ to upload a file as private:
 To upload a file as public:
 `s3cmd -P put FILENAME s3://quickfixn/FILENAME`
 
-Logging will be in s3://quickfixn/quickfixn_logging
-
 Any public files can then be accessed at:
 [http://quickfixn.s3-website-us-east-1.amazonaws.com/FILENAME](http://quickfixn.s3-website-us-east-1.amazonaws.com/FILENAME)
