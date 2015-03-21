@@ -41,4 +41,4 @@ Key points are these:
     
         git push origin master <TAGNAME>
 
-1. Finally, [deploy the website](Deploying-the-website).
+1. Finally, deploy the website.
