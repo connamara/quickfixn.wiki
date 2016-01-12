@@ -1,7 +1,7 @@
 * [QuickFIX/n Homepage](http://quickfixn.org) - Most documentation can be found here
 * [[User FAQ]]
 * [[Contributor FAQ]]
-* [[Packaging and Releasing]]
+* [[Versioning]]
 
 **Link to pre-dir-name-change ("QuickFIX.NET" -> "quickfixn") version:** [here](https://github.com/connamara/quickfixn/tree/6d542bc50c442884ae542d3451a22d95b8af2d5b)  
 (Github for some reason makes it hard to see the full history of the files that were in this dir)
