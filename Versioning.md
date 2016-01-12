@@ -1,6 +1,4 @@
-## Theory
-
-We use [semantic versioning](http://semver.org/).
+We use [semantic versioning](http://semver.org/) for our releases.
 
 > Bug fixes not affecting the API increment the patch version, backwards compatible API additions/changes increment the minor version, and backwards incompatible API changes increment the major version.
 
