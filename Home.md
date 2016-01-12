@@ -6,8 +6,6 @@
 
 ### [[Contributor FAQ]]
 
-[Jenkins](http://quickfixbuild.connamara.com)
-
 [[Packaging and Releasing]]
 
 **Link to pre-dir-name-change ("QuickFIX.NET" -> "quickfixn") version:** [here](https://github.com/connamara/quickfixn/tree/6d542bc50c442884ae542d3451a22d95b8af2d5b)  
