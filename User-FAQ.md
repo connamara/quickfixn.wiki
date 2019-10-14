@@ -54,3 +54,13 @@ Anyway, you want `Message.FromString()`.  Use it like follows:
     msg.FromString(msgStr,true,dd,dd,defaultMsgFactory);
 
 (This is lifted from the unit tests, where this technique is used quite a bit.)
+
+### "Tag appears more than once"
+
+You are either not using a DataDictionary, or your DD is wrong.
+
+A tag cannot appear twice in a message, unless it is within a repeating group.
+
+Without a DataDictionary, the QF/n parser can not know how each group is defined.  It will not know when each group begins or ends, or what fields it contains.  It is simply impossible to parse repeating groups without a DataDictionary.
+
+In actual practice, you should *ALWAYS* have a DataDictionary.  Nearly all connections "in the wild" use repeating groups.
