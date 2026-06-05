@@ -1,4 +1,4 @@
-* [QuickFIX/n Homepage](http://quickfixn.org) - Most documentation can be found here
+* [QuickFIX/n at QuickFIXEngine.org](https://quickfixengine.org/n/) - Most documentation can be found here
 * [[User FAQ]]
 * [[Contributor FAQ]]
 * [[Versioning]]
